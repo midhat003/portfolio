@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HOME */
+.home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.profile {
+    width: 140px;
+    border-radius: 50%;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: linear-gradient(to right, #38bdf8, #0ea5e9);
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+}
+
+/* SECTION */
+.section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* GLASS EFFECT */
+.glass {
+    background: rgba(255,255,255,0.05);
+    margin: 20px;
+    border-radius: 15px;
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* PROJECTS */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+}
+
+/* GALLERY */
+.gallery img {
+    width: 180px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact-box a {
+    color: white;
+    text-decoration: none;
+    background: #1e293b;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
